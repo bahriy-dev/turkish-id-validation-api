@@ -1,10 +1,10 @@
 # Turkish ID Validation API
 
+Check and normalize Turkish tax, identity and contact details for checkout or invoicing.
+
+[Quick start](#quick-start) · [Endpoints](#endpoints) · [Library usage](#using-the-validators-as-a-library)
+
 [![CI](https://github.com/bahriy-dev/turkish-id-validation-api/actions/workflows/ci.yml/badge.svg)](https://github.com/bahriy-dev/turkish-id-validation-api/actions/workflows/ci.yml)
-![Node](https://img.shields.io/badge/node-%E2%89%A522.18-339933?logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
-![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-3.1-6BA539?logo=openapiinitiative&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A small REST web service that validates the Turkish identifiers an e-commerce checkout or an
